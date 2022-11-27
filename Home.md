@@ -1,0 +1,1 @@
+Source article can be found [here](https://medium.com/salt-pepper/create-variation-for-an-algorithm-without-changing-its-structure-using-inheritance-54b187a14414)
